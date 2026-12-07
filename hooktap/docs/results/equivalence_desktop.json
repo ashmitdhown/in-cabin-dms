@@ -1,0 +1,47 @@
+{
+  "[1] torch unfused: combined vs standalone": {
+    "n_frames": 713,
+    "max_abs_all": 0.0,
+    "max_abs_box_px": 0.0,
+    "max_abs_class_score": 0.0,
+    "frames_bit_identical": 713,
+    "nms_same_count": 713,
+    "nms_same_count_and_classes": 713,
+    "nms_max_box_dev_px": 0.0,
+    "nms_max_conf_dev": 0.0
+  },
+  "[2] torch fused:   combined vs standalone": {
+    "n_frames": 713,
+    "max_abs_all": 0.0,
+    "max_abs_box_px": 0.0,
+    "max_abs_class_score": 0.0,
+    "frames_bit_identical": 713,
+    "nms_same_count": 713,
+    "nms_same_count_and_classes": 713,
+    "nms_max_box_dev_px": 0.0,
+    "nms_max_conf_dev": 0.0
+  },
+  "[3] ORT: combined ONNX vs standalone-gaze ONNX": {
+    "n_frames": 713,
+    "max_abs_all": 0.0,
+    "max_abs_box_px": 0.0,
+    "max_abs_class_score": 0.0,
+    "frames_bit_identical": 713,
+    "nms_same_count": 713,
+    "nms_same_count_and_classes": 713,
+    "nms_max_box_dev_px": 0.0,
+    "nms_max_conf_dev": 0.0
+  },
+  "[4] ORT combined vs PyTorch combined (fused)": {
+    "n_frames": 713,
+    "max_abs_all": 0.585418701171875,
+    "max_abs_box_px": 0.585418701171875,
+    "max_abs_class_score": 0.0033264905214309692,
+    "frames_bit_identical": 0,
+    "nms_same_count": 713,
+    "nms_same_count_and_classes": 713,
+    "nms_max_box_dev_px": 0.153717041015625,
+    "nms_max_conf_dev": 0.0014627277851104736,
+    "max_abs_logit": 0.018584251403808594
+  }
+}
